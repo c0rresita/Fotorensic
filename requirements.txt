@@ -1,0 +1,11 @@
+# Foto Forensic - Dependencias
+
+# Interfaz gráfica moderna
+customtkinter==5.2.2
+
+# Procesamiento de imágenes
+Pillow==10.2.0
+numpy==1.26.4
+
+# Análisis EXIF (opcional, Pillow ya incluye soporte básico)
+piexif==1.1.3
